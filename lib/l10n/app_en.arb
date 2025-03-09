@@ -1,0 +1,47 @@
+{
+  "appTitle": "Time Tracker",
+  "statistics": "Statistics",
+  "addTask": "Add Task",
+  "editTask": "Edit Task",
+  "taskName": "Task Name",
+  "taskNameHint": "Enter task name",
+  "taskDescription": "Description",
+  "taskDescriptionHint": "Enter task description (optional)",
+  "dueDate": "Due Date",
+  "dueDateHint": "Select due date (optional)",
+  "notSet": "Not set",
+  "cancel": "Cancel",
+  "save": "Save",
+  "add": "Add",
+  "delete": "Delete",
+  "deleteConfirm": "Are you sure you want to delete this task?",
+  "emptyTaskList": "No tasks yet, click the button below to add one",
+  "pleaseInputTaskName": "Please enter a task name",
+  "weeklyStats": "Weekly Statistics",
+  "totalCompletedTasks": "Total Completed Tasks: {count}",
+  "@totalCompletedTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quickStats": "Quick Stats",
+  "completedTasks": "Completed Tasks",
+  "pendingTasks": "Pending Tasks",
+  "monday": "Mon",
+  "tuesday": "Tue",
+  "wednesday": "Wed",
+  "thursday": "Thu",
+  "friday": "Fri",
+  "saturday": "Sat",
+  "sunday": "Sun",
+  "tasksCount": "{count} tasks",
+  "@tasksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+} 
