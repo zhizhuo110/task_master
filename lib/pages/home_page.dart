@@ -12,6 +12,7 @@ import '../widgets/task_edit_dialog.dart';
 import 'statistics_page.dart';
 import 'package:provider/provider.dart';
 import '../providers/task_provider.dart';
+import '../providers/theme_provider.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({Key? key}) : super(key: key);
@@ -34,19 +35,46 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final themeProvider = Provider.of<ThemeProvider>(context);
+    
     return Scaffold(
       appBar: AppBar(
         title: const Text('时间管理'),
         actions: [
-          IconButton(
-            icon: const Icon(Icons.insert_chart_outlined_rounded),
-            tooltip: '统计',
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => const StatisticsPage()),
-              );
+          PopupMenuButton<String>(
+            icon: const Icon(Icons.more_vert),
+            onSelected: (value) {
+              if (value == 'statistics') {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const StatisticsPage()),
+                );
+              } else if (value == 'theme') {
+                themeProvider.toggleTheme();
+              }
             },
+            itemBuilder: (BuildContext context) => <PopupMenuEntry<String>>[
+              const PopupMenuItem<String>(
+                value: 'statistics',
+                child: Row(
+                  children: [
+                    Icon(Icons.insert_chart_outlined_rounded),
+                    SizedBox(width: 8),
+                    Text('统计'),
+                  ],
+                ),
+              ),
+              PopupMenuItem<String>(
+                value: 'theme',
+                child: Row(
+                  children: [
+                    Icon(themeProvider.isDarkMode ? Icons.light_mode : Icons.dark_mode),
+                    const SizedBox(width: 8),
+                    Text(themeProvider.isDarkMode ? '浅色模式' : '深色模式'),
+                  ],
+                ),
+              ),
+            ],
           ),
         ],
       ),
