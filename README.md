@@ -2,10 +2,10 @@
  * @Author: zhizhuo110
  * @Date: 2025-03-09 12:11:20
  * @LastEditors: zhizhuo110
- * @LastEditTime: 2025-03-09 19:43:54
+ * @LastEditTime: 2025-03-09 19:56:16
  * @FilePath: /time_tracker/README.md
 -->
-# Flutter 时间管理应用
+# TaskMaster - 高效时间管理应用
 
 一个简洁优雅的时间管理应用，帮助您更好地规划和追踪任务。使用 Flutter 开发，支持中英文，具有现代化的 UI 设计。
 
@@ -42,8 +42,8 @@
 
 1. 克隆项目
 ```bash
-git clone https://github.com/your-username/time_tracker.git
-cd time_tracker
+git clone https://github.com/zhizhuo110/task_master.git
+cd taskmaster
 ```
 
 2. 安装依赖
@@ -132,8 +132,7 @@ lib/
 
 如有任何问题或建议，欢迎联系：
 
-- 邮箱：your.email@example.com
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@zhizhuo110](https://github.com/zhizhuo110)
 
 ---
 

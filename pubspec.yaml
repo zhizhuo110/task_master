@@ -1,5 +1,5 @@
-name: time_tracker
-description: "A new Flutter project."
+name: taskmaster
+description: "一个简洁优雅的时间管理应用，帮助您更好地规划和追踪任务。"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
